@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trang Cá Nhân - Nguyễn Văn An</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">NVA</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+      <li><a href="#about" class="nav-link">Giới Thiệu</a></li>
+      <li><a href="#hobbies" class="nav-link">Sở Thích</a></li>
+      <li><a href="#projects" class="nav-link">Dự Án</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button id="colorBtn" class="color-btn" title="Đổi màu nền">🎨</button>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Color Picker Panel -->
+  <div class="color-panel" id="colorPanel">
+    <p>Chọn màu chủ đề:</p>
+    <div class="color-swatches">
+      <button class="swatch" style="background:#0f172a" data-color="#0f172a" title="Đêm"></button>
+      <button class="swatch" style="background:#1e3a5f" data-color="#1e3a5f" title="Đại dương"></button>
+      <button class="swatch" style="background:#1a1a2e" data-color="#1a1a2e" title="Vũ trụ"></button>
+      <button class="swatch" style="background:#2d1b33" data-color="#2d1b33" title="Tím"></button>
+      <button class="swatch" style="background:#1b3a2d" data-color="#1b3a2d" title="Rừng"></button>
+      <button class="swatch" style="background:#3b1f1f" data-color="#3b1f1f" title="Đỏ thẫm"></button>
+      <button class="swatch" style="background:#f8f4ef" data-color="#f8f4ef" title="Kem" data-light="true"></button>
+      <button class="swatch" style="background:#eef2f7" data-color="#eef2f7" title="Xanh nhạt" data-light="true"></button>
+    </div>
+  </div>
+
+  <!-- Hero / Home Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="avatar-wrapper">
+        <div class="avatar">
+          <span class="avatar-initials">NVA</span>
+        </div>
+        <div class="avatar-ring"></div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting" id="greeting">Xin chào!</p>
+        <h1 class="hero-name">Nguyễn Văn An</h1>
+        <p class="hero-role">Sinh viên Công nghệ Thông tin</p>
+        <p class="hero-info">
+          <span>📚 K23DTCN323</span>
+          <span>🏫 PTIT</span>
+          <span>📅 <span id="clock"></span></span>
+        </p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn-primary">Tìm hiểu thêm</a>
+          <a href="#projects" class="btn-secondary">Dự án của tôi</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">↓</div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">Giới Thiệu</h2>
+      <div class="about-grid">
+        <div class="about-card info-card">
+          <h3>Thông Tin Cá Nhân</h3>
+          <ul class="info-list">
+            <li><span class="label">Họ và tên:</span> Nguyễn Văn An</li>
+            <li><span class="label">Tuổi:</span> 21</li>
+            <li><span class="label">Mã sinh viên:</span> K23DTCN323</li>
+            <li><span class="label">Lớp:</span> D23CQCN01-B</li>
+            <li><span class="label">Trường:</span> Học viện Công nghệ Bưu chính Viễn thông</li>
+            <li><span class="label">Email:</span> vanank23@ptit.edu.vn</li>
+          </ul>
+        </div>
+        <div class="about-card bio-card">
+          <h3>Về Tôi</h3>
+          <p>Tôi là sinh viên năm 3 ngành Công nghệ Thông tin tại PTIT. Niềm đam mê của tôi là xây dựng những ứng dụng web hiện đại, thân thiện với người dùng.</p>
+          <p>Tôi luôn tìm cách học hỏi công nghệ mới và áp dụng vào các dự án thực tế. Mục tiêu của tôi là trở thành một Full-stack Developer chuyên nghiệp.</p>
+          <div class="skills-tags">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Java</span>
+            <span class="tag">Spring MVC</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+        <div class="about-card career-card">
+          <h3>Định Hướng Nghề Nghiệp</h3>
+          <div class="career-item">
+            <div class="career-dot"></div>
+            <div>
+              <strong>Hiện tại</strong>
+              <p>Học tập, thực hành và xây dựng portfolio cá nhân</p>
+            </div>
+          </div>
+          <div class="career-item">
+            <div class="career-dot"></div>
+            <div>
+              <strong>Ngắn hạn</strong>
+              <p>Thực tập tại công ty công nghệ, tích lũy kinh nghiệm thực tế</p>
+            </div>
+          </div>
+          <div class="career-item">
+            <div class="career-dot"></div>
+            <div>
+              <strong>Dài hạn</strong>
+              <p>Trở thành Senior Full-stack Developer hoặc Tech Lead</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section class="section section-alt" id="hobbies">
+    <div class="container">
+      <h2 class="section-title">Sở Thích</h2>
+      <p class="section-subtitle">Nhấn vào từng thẻ để khám phá thêm!</p>
+      <div class="hobbies-grid" id="hobbiesGrid">
+        <div class="hobby-card" data-hobby="coding">
+          <div class="hobby-icon">💻</div>
+          <h3>Lập Trình</h3>
+          <div class="hobby-detail">
+            <p>Xây dựng ứng dụng web và mobile. Yêu thích giải các bài toán thuật toán trên LeetCode mỗi ngày.</p>
+            <span class="hobby-tag">Daily practice</span>
+          </div>
+        </div>
+        <div class="hobby-card" data-hobby="reading">
+          <div class="hobby-icon">📖</div>
+          <h3>Đọc Sách</h3>
+          <div class="hobby-detail">
+            <p>Ưa thích sách về công nghệ, khoa học và phát triển bản thân. Mục tiêu 1 cuốn/tháng.</p>
+            <span class="hobby-tag">12 books/year</span>
+          </div>
+        </div>
+        <div class="hobby-card" data-hobby="music">
+          <div class="hobby-icon">🎵</div>
+          <h3>Âm Nhạc</h3>
+          <div class="hobby-detail">
+            <p>Chơi guitar acoustic và yêu thích nhạc indie Việt. Âm nhạc giúp tôi tập trung khi code.</p>
+            <span class="hobby-tag">Guitar & Indie</span>
+          </div>
+        </div>
+        <div class="hobby-card" data-hobby="travel">
+          <div class="hobby-icon">🌏</div>
+          <h3>Du Lịch</h3>
+          <div class="hobby-detail">
+            <p>Khám phá các vùng đất mới của Việt Nam. Đã đi 15 tỉnh thành, mục tiêu đi hết 63 tỉnh.</p>
+            <span class="hobby-tag">15/63 tỉnh</span>
+          </div>
+        </div>
+        <div class="hobby-card" data-hobby="sport">
+          <div class="hobby-icon">⚽</div>
+          <h3>Thể Thao</h3>
+          <div class="hobby-detail">
+            <p>Chơi bóng đá cuối tuần cùng bạn bè. Tập gym 3 buổi/tuần để duy trì sức khỏe.</p>
+            <span class="hobby-tag">Football & Gym</span>
+          </div>
+        </div>
+        <div class="hobby-card" data-hobby="photo">
+          <div class="hobby-icon">📷</div>
+          <h3>Nhiếp Ảnh</h3>
+          <div class="hobby-detail">
+            <p>Chụp ảnh phong cảnh và đường phố. Chia sẻ những khoảnh khắc đẹp của cuộc sống.</p>
+            <span class="hobby-tag">Landscape & Street</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Dự Án</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-lang">Java/JSP</span>
+            <span class="project-status status-done">Hoàn thành</span>
+          </div>
+          <h3>Website Bán Hàng</h3>
+          <p>Ứng dụng web bán hàng sử dụng JSP/Servlet, JDBC kết nối SQL Server. Có chức năng đăng nhập, giỏ hàng, quản lý đơn hàng.</p>
+          <div class="project-tech">
+            <span>JSP</span><span>Servlet</span><span>SQL Server</span><span>Bootstrap</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-lang">Spring MVC</span>
+            <span class="project-status status-progress">Đang làm</span>
+          </div>
+          <h3>Quản Lý Sinh Viên</h3>
+          <p>Hệ thống quản lý thông tin sinh viên với Spring MVC, Hibernate ORM. Hỗ trợ CRUD, tìm kiếm và phân trang.</p>
+          <div class="project-tech">
+            <span>Spring MVC</span><span>Hibernate</span><span>MySQL</span><span>Thymeleaf</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-lang">JavaScript</span>
+            <span class="project-status status-done">Hoàn thành</span>
+          </div>
+          <h3>To-Do App</h3>
+          <p>Ứng dụng quản lý công việc cá nhân với HTML/CSS/JS thuần. Lưu dữ liệu localStorage, có chức năng lọc và tìm kiếm.</p>
+          <div class="project-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2024 Nguyễn Văn An — K23DTCN323 — PTIT</p>
+    <p class="footer-quote">"Code is poetry written in logic."</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
