@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cố ý sai 3 chỗ: mã 5 ký tự, ngày sai định dạng, điểm lớn hơn 10 -->
+<DanhSachSinhVien xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="sinhvien.xsd">
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Nguyễn Văn An</HoTen>
+    <NgaySinh>12/05/2003</NgaySinh>
+    <Diem>11</Diem>
+  </SinhVien>
+</DanhSachSinhVien>

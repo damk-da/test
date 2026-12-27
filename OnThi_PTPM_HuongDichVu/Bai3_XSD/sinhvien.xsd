@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Các kiểu có ràng buộc, tách riêng để dễ đọc -->
+  <xs:simpleType name="KieuMaSV">
+    <xs:restriction base="xs:string">
+      <xs:length value="8"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="KieuHoTen">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+      <xs:maxLength value="50"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="KieuDiem">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="10"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="DanhSachSinhVien">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="SinhVien" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaSV" type="KieuMaSV"/>
+              <xs:element name="HoTen" type="KieuHoTen"/>
+              <xs:element name="NgaySinh" type="xs:date"/>
+              <xs:element name="Diem" type="KieuDiem"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

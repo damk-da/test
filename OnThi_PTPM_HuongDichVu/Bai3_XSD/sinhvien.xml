@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DanhSachSinhVien xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="sinhvien.xsd">
+  <SinhVien>
+    <MaSV>SV000001</MaSV>
+    <HoTen>Nguyễn Văn An</HoTen>
+    <NgaySinh>2003-05-12</NgaySinh>
+    <Diem>8.5</Diem>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV000002</MaSV>
+    <HoTen>Trần Thị Bình</HoTen>
+    <NgaySinh>2003-11-30</NgaySinh>
+    <Diem>10</Diem>
+  </SinhVien>
+</DanhSachSinhVien>

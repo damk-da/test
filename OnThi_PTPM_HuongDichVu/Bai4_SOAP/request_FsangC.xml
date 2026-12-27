@@ -1,0 +1,7 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ser="http://service.ontap/">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <ser:FsangC><f>212</f></ser:FsangC>
+  </soapenv:Body>
+</soapenv:Envelope>
